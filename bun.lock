@@ -24,7 +24,7 @@
     },
     "packages/lucode-starlight": {
       "name": "lucode-starlight",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "dependencies": {
         "@pagefind/default-ui": "^1.5.2",
         "marked": "^18.0.2",
